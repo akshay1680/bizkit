@@ -6,7 +6,8 @@ A bare-bones Python project template.
 
 ```text
 .
-├── main.py
+├── src/
+│   └── main.py
 ├── pyproject.toml
 ├── uv.lock
 ├── .gitignore
@@ -27,12 +28,12 @@ This creates a `.venv/` and installs dependencies from `pyproject.toml` / `uv.lo
 
 ### 2. Run Main Program
 ```bash
-uv run main.py
+uv run src/main.py
 ```
 
 ### 3. Run Tests
 ```bash
-uv run python -m unittest discover tests
+uv run pytest
 ```
 
 ### Adding a Dependency

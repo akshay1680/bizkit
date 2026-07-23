@@ -3,7 +3,10 @@
     "allow": [
       "Bash(uv --version)",
       "Bash(brew list *)",
-      "Bash(uv run *)"
+      "Bash(uv run *)",
+      "Read(//Users/akshay/**)",
+      "Read(//Users/akshay/.Trash/**)",
+      "Bash(uv sync *)"
     ]
   }
 }
