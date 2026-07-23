@@ -1,4 +1,4 @@
-# Python Project
+# Bizkit 
 
 A bare-bones Python project template.
 
