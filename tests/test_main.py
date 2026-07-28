@@ -1,5 +1,6 @@
 import unittest
-from main import main
+
+from src.main import main
 
 
 class TestMain(unittest.TestCase):
